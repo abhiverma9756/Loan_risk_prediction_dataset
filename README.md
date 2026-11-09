@@ -148,6 +148,7 @@ Visualizations were created to make patterns and relationships easier to underst
 
 - **Matplotlib**
 - **Seaborn**
+- **Plotely**
 
 ### Visual Analysis Includes
 
@@ -198,3 +199,6 @@ Train-Test Split
      │
      ▼
 Machine Learning Workflow
+
+
+## @abhishekkumar0720056@gmail.com
