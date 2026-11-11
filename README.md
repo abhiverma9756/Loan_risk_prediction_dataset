@@ -200,5 +200,16 @@ Train-Test Split
      ▼
 Machine Learning Workflow
 
+## 👨‍💻 Author
 
-## @abhishekkumar0720056@gmail.com
+**Abhishek Kumar**
+
+B.Tech (Computer Science & Engineering)
+
+Aspiring Data Analyst | Machine Learning Enthusiast
+
+LinkedIn: www.linkedin.com/in/abhishek-kumar-780872299
+
+---
+
+⭐ If you found this project useful, don't forget to **Star** this repository!
